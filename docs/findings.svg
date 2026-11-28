@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="300" viewBox="0 0 760 300" role="img" aria-labelledby="t d">
+<title id="t">Clipped or broken text by locale, screen, and viewport</title><desc id="d">English (source): login
+mobile=✓ fits, cart
+mobile=✓ fits, settings
+mobile=✓ fits, login
+desktop=✓ fits, cart
+desktop=✓ fits, settings
+desktop=✓ fits; Portuguese: login
+mobile=✗ password, cart
+mobile=✗ summary, settings
+mobile=✗ save, login
+desktop=✗ password, cart
+desktop=✗ summary, settings
+desktop=✗ save; Pseudo-locale (+40%): login
+mobile=✗ password +1, cart
+mobile=✗ settings, settings
+mobile=✗ settings, login
+desktop=✗ password +1, cart
+desktop=✗ settings, settings
+desktop=✗ settings</desc>
+
+<style>
+  .surface { fill: #ffffff; }
+  .ink { fill: #191919; }
+  .ink2 { fill: #666666; }
+  .grid { stroke: #e7e7e7; }
+  .axis { stroke: #c2c2c2; }
+  .s1 { fill: #257de0; stroke: #257de0; }
+  .s2 { fill: #f47230; stroke: #f47230; }
+  .good { fill: #0aac23; }
+  .bad { fill: #dc3c3d; }
+  .warn { fill: #fbb315; }
+  .muted { fill: #c2c2c2; }
+  .cell { fill: #f4f4f4; }
+  .ring { stroke: #ffffff; }
+  .on-fill { fill: #ffffff; }
+  .on-warn { fill: #0b0b0b; }
+  text { font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  @media (prefers-color-scheme: dark) {
+    .surface { fill: #191919; }
+    .ink { fill: #efefef; }
+    .ink2 { fill: #9c9c9c; }
+    .grid { stroke: #303030; }
+    .axis { stroke: #474747; }
+    .s1 { fill: #338ced; stroke: #338ced; }
+    .s2 { fill: #e76624; stroke: #e76624; }
+    .muted { fill: #474747; }
+    .cell { fill: #262626; }
+    .ring { stroke: #191919; }
+  }
+</style>
+<rect class="surface" width="760" height="300" rx="8"/>
+<text x="24.0" y="34.0" class="ink" font-size="17" text-anchor="start" font-weight="600">Clipped or broken text by locale, screen, and viewport</text>
+<text x="24.0" y="56.0" class="ink2" font-size="13" text-anchor="start" font-weight="400">Each red cell names the translation key behind the defect LocaleFrame found on that render (+n more keys).</text>
+<text x="226.3" y="82.0" class="ink2" font-size="12" text-anchor="middle" font-weight="600">login</text>
+<text x="226.3" y="97.0" class="ink2" font-size="12" text-anchor="middle" font-weight="600">mobile</text>
+<text x="319.0" y="82.0" class="ink2" font-size="12" text-anchor="middle" font-weight="600">cart</text>
+<text x="319.0" y="97.0" class="ink2" font-size="12" text-anchor="middle" font-weight="600">mobile</text>
+<text x="411.7" y="82.0" class="ink2" font-size="12" text-anchor="middle" font-weight="600">settings</text>
+<text x="411.7" y="97.0" class="ink2" font-size="12" text-anchor="middle" font-weight="600">mobile</text>
+<text x="504.3" y="82.0" class="ink2" font-size="12" text-anchor="middle" font-weight="600">login</text>
+<text x="504.3" y="97.0" class="ink2" font-size="12" text-anchor="middle" font-weight="600">desktop</text>
+<text x="597.0" y="82.0" class="ink2" font-size="12" text-anchor="middle" font-weight="600">cart</text>
+<text x="597.0" y="97.0" class="ink2" font-size="12" text-anchor="middle" font-weight="600">desktop</text>
+<text x="689.7" y="82.0" class="ink2" font-size="12" text-anchor="middle" font-weight="600">settings</text>
+<text x="689.7" y="97.0" class="ink2" font-size="12" text-anchor="middle" font-weight="600">desktop</text>
+<text x="168.0" y="131.0" class="ink" font-size="13" text-anchor="end" font-weight="400">English (source)</text>
+<rect class="good" x="181.0" y="109" width="90.7" height="36" rx="4"/>
+<text x="226.3" y="131.0" class="on-fill" font-size="12" text-anchor="middle" font-weight="600">✓ fits</text>
+<rect class="good" x="273.7" y="109" width="90.7" height="36" rx="4"/>
+<text x="319.0" y="131.0" class="on-fill" font-size="12" text-anchor="middle" font-weight="600">✓ fits</text>
+<rect class="good" x="366.3" y="109" width="90.7" height="36" rx="4"/>
+<text x="411.7" y="131.0" class="on-fill" font-size="12" text-anchor="middle" font-weight="600">✓ fits</text>
+<rect class="good" x="459.0" y="109" width="90.7" height="36" rx="4"/>
+<text x="504.3" y="131.0" class="on-fill" font-size="12" text-anchor="middle" font-weight="600">✓ fits</text>
+<rect class="good" x="551.7" y="109" width="90.7" height="36" rx="4"/>
+<text x="597.0" y="131.0" class="on-fill" font-size="12" text-anchor="middle" font-weight="600">✓ fits</text>
+<rect class="good" x="644.3" y="109" width="90.7" height="36" rx="4"/>
+<text x="689.7" y="131.0" class="on-fill" font-size="12" text-anchor="middle" font-weight="600">✓ fits</text>
+<text x="168.0" y="169.0" class="ink" font-size="13" text-anchor="end" font-weight="400">Portuguese</text>
+<rect class="bad" x="181.0" y="147" width="90.7" height="36" rx="4"/>
+<text x="226.3" y="169.0" class="on-fill" font-size="12" text-anchor="middle" font-weight="600">✗ password</text>
+<rect class="bad" x="273.7" y="147" width="90.7" height="36" rx="4"/>
+<text x="319.0" y="169.0" class="on-fill" font-size="12" text-anchor="middle" font-weight="600">✗ summary</text>
+<rect class="bad" x="366.3" y="147" width="90.7" height="36" rx="4"/>
+<text x="411.7" y="169.0" class="on-fill" font-size="12" text-anchor="middle" font-weight="600">✗ save</text>
+<rect class="bad" x="459.0" y="147" width="90.7" height="36" rx="4"/>
+<text x="504.3" y="169.0" class="on-fill" font-size="12" text-anchor="middle" font-weight="600">✗ password</text>
+<rect class="bad" x="551.7" y="147" width="90.7" height="36" rx="4"/>
+<text x="597.0" y="169.0" class="on-fill" font-size="12" text-anchor="middle" font-weight="600">✗ summary</text>
+<rect class="bad" x="644.3" y="147" width="90.7" height="36" rx="4"/>
+<text x="689.7" y="169.0" class="on-fill" font-size="12" text-anchor="middle" font-weight="600">✗ save</text>
+<text x="168.0" y="207.0" class="ink" font-size="13" text-anchor="end" font-weight="400">Pseudo-locale (+40%)</text>
+<rect class="bad" x="181.0" y="185" width="90.7" height="36" rx="4"/>
+<text x="226.3" y="207.0" class="on-fill" font-size="12" text-anchor="middle" font-weight="600">✗ password +1</text>
+<rect class="bad" x="273.7" y="185" width="90.7" height="36" rx="4"/>
+<text x="319.0" y="207.0" class="on-fill" font-size="12" text-anchor="middle" font-weight="600">✗ settings</text>
+<rect class="bad" x="366.3" y="185" width="90.7" height="36" rx="4"/>
+<text x="411.7" y="207.0" class="on-fill" font-size="12" text-anchor="middle" font-weight="600">✗ settings</text>
+<rect class="bad" x="459.0" y="185" width="90.7" height="36" rx="4"/>
+<text x="504.3" y="207.0" class="on-fill" font-size="12" text-anchor="middle" font-weight="600">✗ password +1</text>
+<rect class="bad" x="551.7" y="185" width="90.7" height="36" rx="4"/>
+<text x="597.0" y="207.0" class="on-fill" font-size="12" text-anchor="middle" font-weight="600">✗ settings</text>
+<rect class="bad" x="644.3" y="185" width="90.7" height="36" rx="4"/>
+<text x="689.7" y="207.0" class="on-fill" font-size="12" text-anchor="middle" font-weight="600">✗ settings</text>
+<rect class="good" x="24" y="242" width="12" height="12" rx="2"/>
+<text x="42.0" y="252.0" class="ink2" font-size="12" text-anchor="start" font-weight="400">no defect</text>
+<rect class="bad" x="117" y="242" width="12" height="12" rx="2"/>
+<text x="135.0" y="252.0" class="ink2" font-size="12" text-anchor="start" font-weight="400">defect, labelled with its key</text>
+<text x="24.0" y="286.0" class="ink2" font-size="12" text-anchor="start" font-weight="400">A file-only check (lint) flags 1 key; on screen LocaleFrame traces 14 defects to 4 keys. English alone shows none.</text>
+</svg>

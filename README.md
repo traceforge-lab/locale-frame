@@ -4,6 +4,32 @@ Translations can pass every file check and still cut a button label, swap a vari
 
 It also generates pseudo-locales and compares catalogs for missing keys and renamed placeholders.
 
+## Results on the example
+
+![Matrix of locales by screen and viewport: English fits everywhere; Portuguese and the pseudo-locale have defects on every render, each labelled with its key](docs/findings.svg)
+
+English fits on every screen, so a review in the source language passes. The Portuguese catalog also passes a file check except for one renamed placeholder. On screen, LocaleFrame finds the label that spills out of its column, the clipped save button, the raw `{nome}`, and, with the pseudo-locale, the tab label that will break for the next longer language.
+
+| Key | Problem | Where |
+| --- | --- | --- |
+| `settings.save` | clipped | pt, mobile and desktop |
+| `login.password` | overflow | pt and pseudo, mobile and desktop |
+| `cart.summary` | raw placeholder `{nome}` | pt (also caught by lint) |
+| `nav.settings` | clipped | pseudo, every screen |
+
+## How it works
+
+```mermaid
+flowchart LR
+    C[Catalogs<br/>en.json, pt.json] --> P[pseudo: accented,<br/>+40% text]
+    C --> L[lint: missing keys,<br/>renamed placeholders]
+    C & P --> R[Render each screen<br/>per locale × viewport]
+    R --> D[In-page scan: text box vs element,<br/>clipping ancestors, viewport, raw placeholders]
+    D --> K[Map rendered text back to keys<br/>placeholders match any value]
+    K --> O[report.json · report.html<br/>full screenshot + crop per finding]
+    L --> O
+```
+
 ## Install
 
 Use Node.js 20 or newer and Playwright with Chromium.
@@ -76,6 +102,6 @@ A finding is `clipped` when text extends past an element or ancestor that hides 
 
 ## Contribute
 
-Run `npm test`. Browser tests are skipped when Playwright is not installed. Use `claude plugin validate .` to check the marketplace metadata.
+`python docs/make_charts.py` reruns the example and rebuilds the figure in `docs/`. Run `npm test`. Browser tests are skipped when Playwright is not installed. Use `claude plugin validate .` to check the marketplace metadata.
 
 MIT licensed.
