@@ -1,0 +1,6 @@
+{
+  "nav": {"login": "Entrar", "cart": "Carrinho", "settings": "Definições"},
+  "login": {"title": "Bem-vindo de volta", "email": "Email", "password": "Palavra-passe", "submit": "Entrar"},
+  "cart": {"title": "O seu carrinho", "summary": "{nome}, tem {count} artigos", "checkout": "Pagar"},
+  "settings": {"title": "Definições", "displayName": "Nome", "save": "Guardar alterações"}
+}

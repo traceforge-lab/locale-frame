@@ -1,0 +1,16 @@
+{
+  "name": "@traceforge/locale-frame",
+  "version": "0.1.0",
+  "description": "Find translated text that is clipped or overflows on screen and trace it to its translation key.",
+  "type": "module",
+  "license": "MIT",
+  "repository": "github:traceforge-lab/locale-frame",
+  "bin": {"locale-frame": "bin/locale-frame.mjs"},
+  "files": ["bin", "src"],
+  "engines": {"node": ">=20"},
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "example": "node bin/locale-frame.mjs run examples/shop/locale-frame.json"
+  },
+  "peerDependencies": {"playwright": ">=1.40"}
+}

@@ -1,0 +1,20 @@
+{
+  "server": {"command": ["node", "server.mjs"]},
+  "baseURL": "http://127.0.0.1:{port}",
+  "sourceLocale": "en",
+  "locales": [
+    {"code": "en", "messages": "public/locales/en.json"},
+    {"code": "pt", "messages": "public/locales/pt.json"},
+    {"code": "pseudo", "messages": "public/locales/pseudo.json", "pseudo": true}
+  ],
+  "viewports": [
+    {"name": "mobile", "width": 360, "height": 740},
+    {"name": "desktop", "width": 1280, "height": 800}
+  ],
+  "screens": [
+    {"name": "login", "path": "/login.html?lang={locale}"},
+    {"name": "cart", "path": "/cart.html?lang={locale}"},
+    {"name": "settings", "path": "/settings.html?lang={locale}"}
+  ],
+  "waitFor": "body[data-ready]"
+}

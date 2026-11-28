@@ -1,0 +1,6 @@
+{
+  "nav": {"login": "Sign in", "cart": "Cart", "settings": "Settings"},
+  "login": {"title": "Welcome back", "email": "Email", "password": "Password", "submit": "Sign in"},
+  "cart": {"title": "Your cart", "summary": "{name}, you have {count} items", "checkout": "Checkout"},
+  "settings": {"title": "Settings", "displayName": "Name", "save": "Save"}
+}

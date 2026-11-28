@@ -1,0 +1,13 @@
+{
+  "name": "traceforge-locale-frame",
+  "owner": {
+    "name": "TraceForge Lab"
+  },
+  "description": "Find translated text that is clipped or overflows on screen and trace it to its translation key.",
+  "plugins": [
+    {
+      "name": "locale-frame",
+      "source": "./plugins/locale-frame"
+    }
+  ]
+}
